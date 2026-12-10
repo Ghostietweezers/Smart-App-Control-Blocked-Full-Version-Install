@@ -6,18 +6,17 @@ Smart App Control Blocked Installer — Windows setup and configuration · Premi
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Smart App Control Blocked Full Version Install** for Windows.
+> **This is the download page.** Use the link below to get **Smart App Control Blocked Full Version Install** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[leanelemgjj.moltora.com](https://leanelemgjj.moltora.com/)** |
-| **Full URL** | `https://leanelemgjj.moltora.com/` |
+| **Direct link** | **[Install](https://uzybmksataa.nelkora.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[leanelemgjj.moltora.com](https://leanelemgjj.moltora.com/)** in your browser
+1. Open **[Download](https://uzybmksataa.nelkora.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
